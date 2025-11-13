@@ -1,3 +1,6 @@
+# Original Stretch by JarrettR (https://github.com/JarrettR/Stretch)
+# This fork adds Shaper Origin optimizations. Thanks to all past contributors.
+
 import io, os
 import sys
 
@@ -9,6 +12,20 @@ import math
 import cmath
 
 from datetime import datetime
+
+import io, os
+import sys
+
+from bs4 import BeautifulSoup
+
+
+import json
+import math
+import cmath
+
+# AI ASSISTANCE NOTICE: The Run_Plugin method has been enhanced with AI assistance
+# (GitHub Copilot) to generate Shaper-optimized front/back SVG files. Users are
+# recommended to verify output files match expected behavior before production use.
 
 #Running KiCad Linux vs. standalone requires different imports
 # try:
@@ -117,10 +134,23 @@ class SvgWrite(object):
 
         board = Board()
         board.From_PCB(dic)
-        
+        # Generate full board SVG (legacy) and also separate front/back files
         svg = board.To_SVG()
-
         self.Save(svg, outfile)
+
+        # Also write Shaper-friendly front/back SVGs
+        try:
+            front_svg = board.To_SVG_Side('F')
+            back_svg = board.To_SVG_Side('B', mirror=True)
+
+            base, ext = os.path.splitext(outfile)
+            front_file = base + '-front' + ext
+            back_file = base + '-back' + ext
+
+            self.Save(front_svg, front_file)
+            self.Save(back_svg, back_file)
+        except Exception as e:
+            print('Could not generate side-specific SVGs:', e)
 
 
 if __name__ == '__main__':

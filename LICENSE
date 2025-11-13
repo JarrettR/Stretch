@@ -1,4 +1,11 @@
-                    GNU GENERAL PUBLIC LICENSE
+# Stretch (original) Copyright (c) 2018-2025 JarrettR
+# https://github.com/JarrettR/Stretch
+#
+# This fork (Stretch-for-Shaper) extends the original Stretch project with features for Shaper Origin CNC.
+#
+# Thanks also to all past contributors to the Stretch project.
+
+GNU GENERAL PUBLIC LICENSE
                        Version 3, 29 June 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>

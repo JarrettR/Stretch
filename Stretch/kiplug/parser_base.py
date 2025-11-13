@@ -24,6 +24,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+# Original Stretch by JarrettR (https://github.com/JarrettR/Stretch)
+# This fork adds Shaper Origin optimizations. Thanks to all past contributors.
 """
 
 

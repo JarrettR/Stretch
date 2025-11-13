@@ -5,6 +5,13 @@ Note: Due to the constantly moving target of the KiCad file format, and also mor
 
 # Stretch
 
+**Original Author:** JarrettR  
+**Original Repository:** https://github.com/JarrettR/Stretch
+
+**This fork (Stretch-for-Shaper) extends the original Stretch project with features for Shaper Origin CNC.**
+
+**Thanks also to all past contributors to the Stretch project.**
+
 Allow your PCBs to _stretch_!
 
 ## The Process
